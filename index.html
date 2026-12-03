@@ -70,7 +70,7 @@
     <label>Тип билета:</label>
     <select id="ticket">
         <option value="standard">Стандартный — 1500 тг</option>
-        <option value="vip">VIP — 300 тг</option>
+        <option value="vip">VIP — 3000 тг</option>
     </select>
 
     <label>Количество билетов:</label>
@@ -99,7 +99,7 @@
             return;
         }
 
-        const price = ticket === "vip" ? 300 : 1500;
+        const price = ticket === "vip" ? 3000 : 1500;
         const total = price * quantity;
 
         document.getElementById("message").textContent =
