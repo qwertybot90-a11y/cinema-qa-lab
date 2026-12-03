@@ -83,9 +83,15 @@
 
 <script>
     function buyTicket() {
-        const name = document.getElementById("name").value;
+        const name = document.getElementById("name").value.trim();
         const ticket = document.getElementById("ticket").value;
         const quantity = Number(document.getElementById("quantity").value);
+
+        if (!name) {
+            document.getElementById("message").textContent =
+                "Пожалуйста, введите ваше имя!";
+            return;
+        }
 
         const price = ticket === "vip" ? 300 : 1500;
         const total = price * quantity;
