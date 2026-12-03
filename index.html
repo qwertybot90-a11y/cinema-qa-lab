@@ -93,6 +93,12 @@
             return;
         }
 
+        if (!Number.isInteger(quantity) || quantity < 1) {
+            document.getElementById("message").textContent =
+                "Количество билетов должно быть не меньше 1!";
+            return;
+        }
+
         const price = ticket === "vip" ? 300 : 1500;
         const total = price * quantity;
 
